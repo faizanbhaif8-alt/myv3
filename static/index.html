@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI GitHub Bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🤖 AI DevBot</h2>
+            </div>
+            <nav class="nav-menu">
+                <button id="newProjectBtn" class="nav-btn">➕ New Project</button>
+                <button id="historyBtn" class="nav-btn">📜 History</button>
+            </nav>
+            <div class="history-list" id="historyList">
+                <!-- History items will appear here -->
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <div class="chat-header">
+                <h3>GitHub Project Manager</h3>
+                <span class="status">🟢 AI Ready</span>
+            </div>
+            <div class="messages" id="messages">
+                <div class="message bot">
+                    👋 Hello! I can create full GitHub projects from your text commands.<br>
+                    Try: <strong>"Create a simple calculator web app with HTML, CSS, JS"</strong>
+                </div>
+            </div>
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Type a command or ask anything..." autofocus>
+                <button id="sendBtn">Send</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
